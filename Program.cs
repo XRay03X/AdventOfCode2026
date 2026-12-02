@@ -6,5 +6,8 @@ class Program
     {
         Day01.Megoldas();
         Day01.MegoldasPart2();
+        Day02.Megoldas();
+        Day02.MegoldasPart2();
+
     }
 }

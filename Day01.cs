@@ -7,7 +7,7 @@ public class Day01
 {
  public static void Megoldas()
     {
-        StreamReader be_file=new StreamReader("input.txt");
+        StreamReader be_file=new StreamReader("input/input.txt");
         List<int> szamok = new List<int>();
         while (!be_file.EndOfStream)
         {
@@ -35,7 +35,7 @@ public class Day01
     {
         List<int> szamok = new List<int>();
 
-        StreamReader be_file = new StreamReader("input.txt");
+        StreamReader be_file = new StreamReader("input/input.txt");
 
         while (!be_file.EndOfStream)
         {
